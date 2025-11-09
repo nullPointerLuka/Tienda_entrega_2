@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Icono de la preferencia -->
+    <ImageView
+        android:id="@+id/pref_icon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:contentDescription="@string/preferences"
+        app:srcCompat="@drawable/ic_notifications"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/pref_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/notifications"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        app:layout_constraintStart_toEndOf="@id/pref_icon"
+        app:layout_constraintEnd_toStartOf="@id/pref_arrow"
+        app:layout_constraintTop_toTopOf="@id/pref_icon"/>
+
+    <!-- Descripción -->
+    <TextView
+        android:id="@+id/pref_description"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/manage_push_notifications"
+        android:textColor="@color/card_dark"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/pref_title"
+        app:layout_constraintEnd_toEndOf="@id/pref_title"
+        app:layout_constraintTop_toBottomOf="@id/pref_title"/>
+
+    <!-- Flecha al final -->
+    <ImageView
+        android:id="@+id/pref_arrow"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:contentDescription="@string/arrow_icon"
+        app:srcCompat="@drawable/ic_chevron_right"
+        app:tint="?attr/colorControlNormal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

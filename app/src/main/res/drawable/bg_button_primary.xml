@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Fondo redondeado para botones.
+  Por defecto es blanco y permite ser tintado con android:backgroundTint (ej. @color/secondary).
+  Incluye ripple para feedback táctil (API 21+).
+-->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/white_translucent_30">
+
+    <!-- Estado base (se puede tintar desde la vista con backgroundTint) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+            <corners android:radius="12dp" />
+            <padding
+                android:left="8dp"
+                android:top="8dp"
+                android:right="8dp"
+                android:bottom="8dp" />
+        </shape>
+    </item>
+
+</ripple>

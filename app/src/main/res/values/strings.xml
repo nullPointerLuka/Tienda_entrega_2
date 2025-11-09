@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">Sainae</string>
+    <string name="welcome_title">Bienvenido a Sainae!</string>
+    <string name="welcome_subtitle">Tu tienda en línea de confianza.</string>
+    <string name="register">Registrarse</string>
+    <string name="login">Iniciar Sesion</string>
+
+    <string name="login_title">Iniciar Sesion</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="login_button">Iniciar Sesion</string>
+
+    <string name="user_icon">Icono de Usuario</string>
+
+    <string name="document_type">Tipo De Documento</string>
+
+    <string-array name="document_types">
+        <item>CC</item>
+        <item>PPT</item>
+        <item>TI</item>
+    </string-array>
+
+
+    <string name="create_account">Crear Cuenta</string>
+    <string name="first_name">Nombres</string>
+    <string name="last_name">Apellidos</string>
+    <string name="document_number">Numero de documento</string>
+    <string name="email">Email</string>
+    <string name="password">contraseña</string>
+    <string name="confirm_password">confirmar contraseña</string>
+    <string name="phone_number">Numero Telefonico </string>
+<!--main-->
+    <string name="main_title">Tienda en línea</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_shop">Tienda</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_profile">Perfil</string>
+
+    <!-- Shop -->
+    <string name="shop_search_hint">Buscar productos...</string>
+    <string name="shop_add_to_cart">Agregar al carrito</string>
+
+    <!-- History -->
+    <string name="history_title">Historial de compras</string>
+    <string name="history_empty">Aún no has realizado compras</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Perfil</string>
+    <string name="profile_logout">Cerrar sesión</string>
+
+    <string name="back">Regresar</string>
+
+
+
+    <string name="cart">Carrito</string>
+    <string name="filter">Filtros</string>
+    <string name="search_products">Buscar productos...</string>
+    <string name="add_to_cart">Agregar al carrito</string>
+
+
+
+    <string name="history_product_image">Imagen del producto</string>
+    <string name="history_sample_date">July 20, 2024</string>
+    <string name="history_status_delivered">Delivered</string>
+    <string name="history_status_processing">Processing</string>
+
+
+    <string name="product_name_placeholder">Nombre del producto</string>
+    <string name="product_price_placeholder">$0.00</string>
+    <string name="edit">Editar</string>
+    <string name="delete">Eliminar</string>
+
+    <string name="product_price">$%1$s</string>
+    <string name="profile_name">Sophia Clark</string>
+    <string name="profile_email">sophia.clark@email.com</string>
+    <string name="profile_phone_label">Phone</string>
+    <string name="profile_phone_value">+1 (555) 123-4567</string>
+    <string name="profile_address_label">Address</string>
+    <string name="profile_address_value">123 Main St, Anytown, USA</string>
+    <string name="edit_profile">Editar Perfil</string>
+    <string name="logout">Cerrar Sesion</string>
+    <string name="profile_image_desc">Imagen de perfil del usuario</string>
+
+
+    <string name="product_image">Imagen del producto</string>
+
+
+    <string name="preferences">Preferencias</string>
+    <string name="notifications">Notificaciones</string>
+    <string name="manage_push_notifications">Ajustes de notifcaciones Push</string>
+    <string name="arrow_icon">Arrow icon</string>
+
+    <string name="total">Total</string>
+    <string name="proceed_to_checkout">Proceder al pago</string>
+    <string name="remove_item">Eliminar Producto</string>
+
+
+</resources>

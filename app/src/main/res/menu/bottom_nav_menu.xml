@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_shop"
+        android:title="Menu"
+        android:icon="@drawable/ic_shop" />
+
+    <item
+        android:id="@+id/nav_history"
+        android:title="Historial"
+        android:icon="@drawable/ic_history" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:title="Ajustes"
+        android:icon="@drawable/ic_user" />
+
+    <item
+        android:id="@+id/nav_admin"
+        android:title="Administrador"
+        android:icon="@drawable/ic_user" />
+</menu>
